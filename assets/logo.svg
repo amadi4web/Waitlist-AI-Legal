@@ -1,0 +1,6 @@
+<!-- Placeholder SVG Logo - Replace with your actual logo -->
+<svg width="200" height="60" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="60" fill="#0a2342" rx="8"/>
+  <text x="100" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#c4a25a" text-anchor="middle">Legal AI</text>
+</svg>
+

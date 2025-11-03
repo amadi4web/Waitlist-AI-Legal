@@ -1,0 +1,11 @@
+# robots.txt for Legal AI Advisor Waitlist
+
+User-agent: *
+Allow: /
+
+# Disallow form submission endpoints (if any)
+Disallow: /api/
+
+# Sitemap (update when you have a sitemap)
+# Sitemap: https://YOUR_DOMAIN/sitemap.xml
+

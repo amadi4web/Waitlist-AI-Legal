@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Confidential Legal AI Advisor that runs locally with Ollama Gemma 3 4B. Fast drafting, summaries, and insights—without sending client data to the cloud.">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://YOUR_DOMAIN/" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Legal AI Advisor — Private, Local, Fast">
+    <meta property="og:description" content="Runs locally via Ollama Gemma 3 4B. Keep client data on-device.">
+    <meta property="og:image" content="https://YOUR_DOMAIN/assets/og-image.png">
+    <meta property="og:url" content="https://YOUR_DOMAIN/">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Legal AI Advisor — Private, Local, Fast">
+    <meta name="twitter:description" content="Runs locally via Ollama Gemma 3 4B. Keep client data on-device.">
+    <meta name="twitter:image" content="https://YOUR_DOMAIN/assets/og-image.png">
+    
+    <title>Legal AI Advisor — Private, Local, Fast | Ollama Gemma 3 4B</title>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Legal AI Advisor",
+      "url": "https://YOUR_DOMAIN/"
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does it run locally?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, it runs locally via Ollama with Gemma 3 4B for on-device privacy. No cloud processing means your client data never leaves your machine."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my data sent to the cloud?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Drafting and analysis happen entirely on your machine. Your email is only used for the waitlist notification and is never shared with third parties."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can Legal AI Advisor do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Legal AI Advisor helps with contract drafting, document summarization, legal research assistance, and case analysis—all processed locally on your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this legal advice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Legal AI Advisor is a tool to assist legal professionals. It does not constitute legal advice, and users should always consult with qualified attorneys for legal matters."
+          }
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="assets/logo1.svg" alt="Legal AI Advisor Logo" class="logo-icon" />
+                    <h1>Legal AI Advisor</h1>
+                </div>
+                <nav class="nav" aria-label="Main navigation">
+                    <a href="#benefits" class="nav-link">Benefits</a>
+                    <a href="#faq" class="nav-link">FAQ</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2 class="hero-title">Confidential Legal AI Advisor — Runs Locally with Ollama</h2>
+            <p class="hero-subtitle">Draft faster, summarize smarter, and keep client data on-device with Gemma 3 4B.</p>
+            <p class="hero-description">Privacy-first legal assistance that processes everything locally. No cloud dependencies. No data sharing. Just fast, secure, and confidential legal support.</p>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits">
+        <div class="container">
+            <h2 class="section-title">Why Choose Legal AI Advisor?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🔒</div>
+                    <h3 class="benefit-title">Privacy-First</h3>
+                    <p class="benefit-text">All processing happens on your machine. Client data never leaves your device, ensuring complete confidentiality and compliance with data protection regulations.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h3 class="benefit-title">On-Device Speed</h3>
+                    <p class="benefit-text">Powered by Ollama's Gemma 3 4B model, optimized for fast local inference. No network latency—get instant results without waiting for cloud responses.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">📚</div>
+                    <h3 class="benefit-title">Cite Sources</h3>
+                    <p class="benefit-text">Get references and citations for legal research, helping you verify information and build stronger cases with confidence.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🛡️</div>
+                    <h3 class="benefit-title">Offline Capable</h3>
+                    <p class="benefit-text">Works completely offline once set up. No internet connection required for drafting, analysis, or research assistance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Waitlist Form Section -->
+    <section class="waitlist">
+        <div class="container">
+            <div class="waitlist-content">
+                <h2 class="section-title">Join the Waitlist</h2>
+                <p class="waitlist-description">Be among the first to experience private, local legal AI assistance. Get notified when Legal AI Advisor launches.</p>
+                
+                <form id="waitlist-form" action="https://formspree.io/f/xjkpzeaq" method="POST" novalidate>
+                    <div class="form-group">
+                        <label for="email" class="sr-only">Email address</label>
+                        <input 
+                            id="email" 
+                            name="email" 
+                            type="email" 
+                            placeholder="you@firm.com" 
+                            required 
+                            inputmode="email" 
+                            autocomplete="email"
+                            aria-describedby="email-error"
+                        />
+                        <span id="email-error" class="error-message" role="alert" aria-live="polite"></span>
+                    </div>
+                    
+                    <!-- Honeypot field -->
+                    <input 
+                        type="text" 
+                        name="_gotcha" 
+                        tabindex="-1" 
+                        autocomplete="off" 
+                        class="sr-only" 
+                        aria-hidden="true"
+                    />
+                    
+                    <!-- Hidden fields -->
+                    <input type="hidden" name="_subject" value="Waitlist signup — Legal AI Advisor" />
+                    <input type="hidden" name="utm_source" />
+                    <input type="hidden" name="utm_medium" />
+                    <input type="hidden" name="utm_campaign" />
+                    <input type="hidden" name="utm_term" />
+                    <input type="hidden" name="utm_content" />
+                    
+                    <button id="submit-btn" type="submit" class="btn-primary">
+                        <span class="btn-text">Join waitlist</span>
+                        <span class="btn-loader" aria-hidden="true">⏳</span>
+                    </button>
+                </form>
+                
+                <div id="form-status" role="status" aria-live="polite" class="form-status"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <h3 class="faq-question">Does it run locally?</h3>
+                    <p class="faq-answer">Yes, it runs locally via Ollama with Gemma 3 4B for on-device privacy. No cloud processing means your client data never leaves your machine.</p>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question">Is my data sent to the cloud?</h3>
+                    <p class="faq-answer">No. Drafting and analysis happen entirely on your machine. Your email is only used for the waitlist notification and is never shared with third parties.</p>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question">What can Legal AI Advisor do?</h3>
+                    <p class="faq-answer">Legal AI Advisor helps with contract drafting, document summarization, legal research assistance, and case analysis—all processed locally on your device.</p>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question">Is this legal advice?</h3>
+                    <p class="faq-answer">No. Legal AI Advisor is a tool to assist legal professionals. It does not constitute legal advice, and users should always consult with qualified attorneys for legal matters.</p>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question">What are the system requirements?</h3>
+                    <p class="faq-answer">You'll need Ollama installed with the Gemma 3 4B model. The application runs on your local machine and requires sufficient RAM for model inference (typically 4GB+ recommended).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">
+                    <strong>Privacy Note:</strong> Your email address is used solely for waitlist notifications and will not be shared with third parties. 
+                    <strong>Disclaimer:</strong> Legal AI Advisor is a tool for legal professionals and does not constitute legal advice.
+                </p>
+                <p class="footer-copyright">&copy; 2025 Legal AI Advisor. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
+
